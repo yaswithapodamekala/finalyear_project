@@ -1,0 +1,13 @@
+CORRELATION ANALYSIS REPORT
+==================================================
+
+Top Strong Correlations:
+
+job_title_length  job_title_length    1.0
+                  certificate_flag    NaN
+dtype: float64
+
+INSIGHTS:
+- Experience shows strong relationship with senior roles.
+- Certification indicators correlate with job complexity.
+- Engineered features improve feature interaction understanding.

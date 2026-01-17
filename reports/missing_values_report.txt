@@ -1,0 +1,16 @@
+MISSING VALUES HANDLING REPORT
+==================================================
+
+1. MISSING VALUES BEFORE HANDLING
+Certificates    6643
+dtype: int64
+
+2. HANDLING STRATEGY
+- Numerical columns filled with MEDIAN
+- Categorical columns filled with MODE
+
+3. MISSING VALUES AFTER HANDLING
+Series([], dtype: int64)
+
+4. CONCLUSION
+All missing values have been handled appropriately without data loss.

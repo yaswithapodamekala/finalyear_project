@@ -1,0 +1,6 @@
+DATA TYPE CONVERSION LOG
+==================================================
+
+experience_level: object → int
+salary_range: object → float (LPA avg)
+posting_date: object → datetime

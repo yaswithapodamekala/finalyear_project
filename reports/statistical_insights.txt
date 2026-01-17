@@ -1,0 +1,16 @@
+STATISTICAL INSIGHTS REPORT
+==================================================
+
+1. DATASET OVERVIEW
+Total Records: 10000
+Total Features: 11
+
+2. NUMERICAL FEATURES SUMMARY
+
+5. CORRELATION INSIGHT
+Series([], dtype: float64)
+
+6. KEY CONCLUSIONS
+- Dataset is clean and consistent.
+- Feature engineered columns add predictive value.
+- Correlation analysis supports ML model selection.

@@ -1,0 +1,90 @@
+BASIC DATA SUMMARY REPORT
+==================================================
+
+1. DATASET SHAPE
+Rows (Records): 10000
+Columns (Features): 16
+
+2. COLUMN NAMES
+- job_title
+- company
+- industry
+- location
+- required_skills
+- experience_level
+- salary_range
+- job_description
+- posting_date
+- demand_label
+- Certificates
+- job_title_length
+- certificate_flag
+- skill_count
+- experience_category
+- senior_role
+
+3. DATA TYPES
+job_title              object
+company                object
+industry               object
+location               object
+required_skills        object
+experience_level       object
+salary_range           object
+job_description        object
+posting_date           object
+demand_label           object
+Certificates           object
+job_title_length        int64
+certificate_flag        int64
+skill_count             int64
+experience_category     int64
+senior_role             int64
+dtype: object
+
+4. MISSING VALUES COUNT
+job_title              0
+company                0
+industry               0
+location               0
+required_skills        0
+experience_level       0
+salary_range           0
+job_description        0
+posting_date           0
+demand_label           0
+Certificates           0
+job_title_length       0
+certificate_flag       0
+skill_count            0
+experience_category    0
+senior_role            0
+dtype: int64
+
+5. DUPLICATE RECORDS
+Number of duplicate rows: 0
+
+6. STATISTICAL SUMMARY (NUMERICAL FEATURES)
+       job_title_length  ...  senior_role
+count      10000.000000  ...      10000.0
+mean          15.227700  ...          0.0
+std            3.104644  ...          0.0
+min           11.000000  ...          0.0
+25%           12.000000  ...          0.0
+50%           15.000000  ...          0.0
+75%           17.000000  ...          0.0
+max           22.000000  ...          0.0
+
+[8 rows x 5 columns]
+
+7. CATEGORICAL FEATURES SUMMARY
+          job_title      company  ... demand_label              Certificates
+count         10000        10000  ...        10000                     10000
+unique           12          500  ...            3                         4
+top     ml engineer  company_271  ...       medium  cybersecurity essentials
+freq            874           35  ...         3429                      7497
+
+[4 rows x 11 columns]
+
+8. SUMMARY NOTE
+The dataset has been successfully loaded and summarized. Basic structure, missing values, duplicates, and statistical properties have been analyzed, making the data ready for further EDA and modeling.

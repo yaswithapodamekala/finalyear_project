@@ -1,0 +1,11 @@
+DATA CLEANING PIPELINE LOG
+==================================================
+
+Initial Shape: (10000, 11)
+✔ Missing values handled
+✔ Duplicates removed: 0
+✔ Text standardized
+✔ Data validation passed
+
+Cleaned dataset saved to:
+D:\finalyear_project\dataset\job_market_analytics_cleaned.csv

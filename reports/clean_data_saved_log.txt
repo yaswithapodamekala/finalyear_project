@@ -1,0 +1,12 @@
+CLEAN DATASET SAVED SUCCESSFULLY
+==================================================
+Raw Dataset Path:
+D:\finalyear_project\dataset\job_market_analytics_final_with_certificates.csv
+
+Clean Dataset Path:
+D:\finalyear_project\dataset\job_market_analytics_cleaned.csv
+
+Cleaning Steps Applied:
+- Missing values handled
+- Duplicate records removed
+- Text standardized
